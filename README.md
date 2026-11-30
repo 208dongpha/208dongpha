@@ -1,6 +1,6 @@
 # Hi, I'm Dong 👋
 
-### Data Engineer Fresher | Python · SQL · Spark · Kafka · GCP
+### AI & Data Engineer | Python · SQL · Spark · Kafka · GCP
 
 I'm a Data Science student at the University of Transport Ho Chi Minh City, interested in building reliable data pipelines, lakehouse platforms, and useful data products.
 
